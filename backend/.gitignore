@@ -32,5 +32,9 @@ build/
 ### VS Code ###
 .vscode/
 
-### Banco de daodos###
-
+### Environment & Local Config ###
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
